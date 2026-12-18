@@ -10,8 +10,8 @@ Backend engineer working on payments in fintech, about two years in. I build ser
 
 | Project | What it shows | Live demo |
 | --- | --- | --- |
-| [**go-payments-service**](https://github.com/rohitgmehta029-cyber/go-payments-service) | Payment intents with idempotency keys, signed webhooks with dedupe, and a transactional outbox with retries and backoff. Standard library Go, fully tested. | [Open](https://go-payments-service.onrender.com) |
-| [**event-nudge-orchestrator**](https://github.com/rohitgmehta029-cyber/event-nudge-orchestrator) | Kafka events start Temporal workflows that nudge users over WhatsApp, email, SMS and AI calls, with quiet hours, retry caps and cancellation. Bring your own provider accounts. | [Open](https://event-nudge-orchestrator.onrender.com) |
+| [**txn-guard**](https://github.com/rohitgmehta029-cyber/txn-guard) | Retry-safe payments API: idempotency keys, signed webhooks with dedupe, and a transactional outbox with retries and backoff. Standard library Go, fully tested. | [Open](https://txn-guard.onrender.com) |
+| [**reachflow**](https://github.com/rohitgmehta029-cyber/reachflow) | Kafka events start Temporal workflows that send reminders over email, SMS, WhatsApp and voice, with quiet hours, retry caps and cancellation. Bring your own provider accounts. | [Open](https://reachflow-zg86.onrender.com) |
 
 #### Find me
 
